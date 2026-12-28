@@ -36,3 +36,7 @@ The same five states are on top with all three measures.
 
 ## Data
 CMS, [Medicare Part D Prescribers by Geography and Drug](https://data.cms.gov/provider-summary-by-type-of-service/medicare-part-d-prescribers/medicare-part-d-prescribers-by-geography-and-drug), years 2023 and 2024.
+The small data file here came from a public GitHub copy of the CMS files (ameadows3/portfolio-health-pipeline). Six rows were checked against the official CMS site, and all matched.
+
+## Tools
+SQL (SQLite, DB Browser) and Power BI
